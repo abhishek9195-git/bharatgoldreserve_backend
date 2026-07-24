@@ -1,0 +1,6482 @@
+[
+  {
+    "city_slug": "port-blair",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "garacharma",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bambooflat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "prothrapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mayabunder",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "diglipur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rangat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "car-nicobar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hut-bay",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "campbell-bay",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ferrargunj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "wimberlygunj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "havelock-island",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "neil-island",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "baratang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kadamtala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kalighat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nancowry",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "teressa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "katchal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "visakhapatnam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vijayawada",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "guntur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nellore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kurnool",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rajahmundry",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tirupati",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kakinada",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kadapa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "anantapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vizianagaram",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "eluru",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ongole",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nandyal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "machilipatnam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "adoni",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tenali",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "proddatur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chittoor",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hindupur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "itanagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "naharlagun",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pasighat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tawang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ziro",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tezu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "aalo",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bomdila",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "namsai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "changlang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "roing",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "daporijo",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khonsa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "seppa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dirang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "longding",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "yingkiong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "anini",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "koloriang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jairampur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "guwahati",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "silchar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dibrugarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jorhat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nagaon",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tinsukia",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tezpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bongaigaon",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dhubri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "karimganj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sivasagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "goalpara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "barpeta",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "north-lakhimpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "diphu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lumding",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hailakandi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "golaghat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "haflong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kokrajhar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "patna",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gaya",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhagalpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "muzaffarpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "purnia",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "darbhanga",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bihar-sharif",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "arrah",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "begusarai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "katihar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "munger",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chhapra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "danapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bettiah",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "saharsa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sasaram",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hajipur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dehri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "siwan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "motihari",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chandigarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "manimajra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "attawa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "badheri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "burail",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dhanas",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hallomajra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kajheri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kalka",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "maloya",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "behlana",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "daria",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "maulijagran",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kishangarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "raipur-kalan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "raipur-khurd",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sarangpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khuda-alisher",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khuda-jassu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khuda-lahora",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "raipur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhilai-nagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bilaspur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "korba",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rajnandgaon",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "raigarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jagdalpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ambikapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "durg",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dhamtari",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chirmiri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhatapara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mahasamund",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kanker",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kawardha",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "babanpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tilda-newra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "champa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "naila-janjgir",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dalli-rajhara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "daman",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "diu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "silvassa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "amli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dadra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "naroli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rakholi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dunetha",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhimpore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kadaiya",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "marwad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "masat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "galonda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "samarvarni",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sayli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "luhari",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dapada",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khanvel",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "randha",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "velugam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "new-delhi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "north-delhi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "south-delhi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "east-delhi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "west-delhi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "dwarka",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "rohini",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "karol-bagh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "connaught-place",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "chandni-chowk",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "lajpat-nagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "vasant-kunj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "saket",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "janakpuri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "pitampura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "mayur-vihar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "shahdara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "najafgarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "okhla",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "narendranagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14437.0,
+    "carat_22k": 13235.0,
+    "carat_18k": 10831.0,
+    "carat_14k": 8424.0
+  },
+  {
+    "city_slug": "panaji",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "margao",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vasco-da-gama",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mapusa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ponda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bicholim",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "curchorem",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "cuncolim",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "valpoi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sanguem",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pernem",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "canacona",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "quepem",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "calangute",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "porvorim",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "anjuna",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "candolim",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "aldona",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "colva",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "benaulim",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ahmedabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "surat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vadodara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rajkot",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhavnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jamnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "junagadh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gandhinagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gandhidham",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "anand",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "navsari",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "morbi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nadiad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bharuch",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mehsana",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhuj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "porbandar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "palanpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "valsad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vapi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "faridabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gurugram",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "panipat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ambala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "yamunanagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rohtak",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hisar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "karnal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sonipat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "panchkula",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhiwani",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sirsa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bahadurgarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jind",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "thanesar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kaithal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rewari",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "palwal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jagadhri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "narnaul",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "shimla",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dharamshala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mandi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "solan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "baddi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nahan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "palampur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kullu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "manali",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hamirpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "una",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bilaspur-hp",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chamba",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "paonta-sahib",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sundarnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kangra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dalhousie",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nurpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nalagarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "keylong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "srinagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jammu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "anantnag",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "baramulla",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "udhampur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kathua",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sopore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rajouri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "poonch",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kupwara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pulwama",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ganderbal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "budgam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kulgam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "shopian",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bandipora",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "samba",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kishtwar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "doda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "reasi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jamshedpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dhanbad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ranchi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bokaro-steel-city",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "deoghar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "phusro",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hazaribagh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "giridih",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ramgarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "medininagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chirkunda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jhumri-telaiya",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sahibganj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chaibasa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lohardaga",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dumka",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gudri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "simdega",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chatra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pakur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bengaluru",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "mysuru",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "hubballi-dharwad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "mangaluru",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "belagavi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "kalaburagi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "davanagere",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "ballari",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "vijayapura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "shivamogga",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "tumakuru",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "raichur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "bidar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "hosapete",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "gadag",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "hassan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "udupi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "robertsonpet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "bhadravati",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "chitradurga",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "thiruvananthapuram",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kochi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kozhikode",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kollam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "thrissur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kannur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "alappuzha",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kottayam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "palakkad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "manjeri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "thalassery",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ponnani",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vatakara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kanhangad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "payyanur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "koyilandy",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "neyyattinkara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kayamkulam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "malappuram",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kasaragod",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "leh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kargil",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "diskit",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "padum",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nyoma",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khaltse",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sankoo",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "drass",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "turtuk",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sumoor",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tangtse",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "saspol",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chushul",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "upshi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hanle",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "durbuk",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chiktan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "panamik",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "zangla",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "alchi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kavaratti",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "agatti",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "andrott",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "amini",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kadmat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kalpeni",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "minicoy",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chetlat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bitra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kiltan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "suheli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bangaram",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "thinnakara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "cheriyam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pitti",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "viringili",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "parali-1",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "parali-2",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kalputhi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tilakkam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "indore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhopal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jabalpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gwalior",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ujjain",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dewas",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "satna",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ratlam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rewa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "murwara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "singrauli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "burhanpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khandwa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhind",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chhindwara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "guna",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "shivpuri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vidisha",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chhatarpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mumbai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "pune",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "nagpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "thane",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "nashik",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "pimpri-chinchwad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "kalyan-dombivli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "vasai-virar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "aurangabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "navi-mumbai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "solapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "mira-bhayandar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "bhiwandi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "amravati",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "nanded",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "kolhapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "ulhasnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "sangli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "malegaon",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "jalgaon",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "imphal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "thoubal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bishnupur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "churachandpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ukhrul",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "senapati",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kakching",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jiribam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "moreh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tamenglong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chandel",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kangpokpi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "noney",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pherzawl",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kamjong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tengnoupal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lilong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mayang-imphal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "yairipok",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "wangjing",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "shillong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nongstoin",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jowai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "baghmara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "williamnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "resubelpara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mairang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nongpoh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "cherrapunji",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ampati",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khliehriat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mawkyrwat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dawki",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ranikor",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "umling",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mawlynnong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "byrnihat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "laskein",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tikrikilla",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "aizawl",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lunglei",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "saiha",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "champhai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kolasib",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "serchhip",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lawngtlai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mamit",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hnahthial",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khawzawl",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "saitual",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bairabi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "vairengte",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "thenzawl",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "darlawn",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "north-vanlaiphai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "zawlnuam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lengpui",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tlabung",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tuipang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dimapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kohima",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mokokchung",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tuensang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "wokha",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "zunheboto",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mon",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "phek",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kiphire",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "longleng",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "peren",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chumoukedima",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tseminyu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "shamator",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "niuland",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "medziphema",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pfutsero",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jalukie",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "changtongya",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tuli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhubaneswar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "cuttack",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rourkela",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "berhampur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sambalpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "puri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "balasore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhadrak",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "baripada",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jharsuguda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jeypore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bargarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rayagada",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bolangir",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kendujhar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "angul",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dhenkanal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jagatsinghpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kendrapara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "paradip",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "puducherry",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "karaikal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "yanam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mahe",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ozhukarai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "villianur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ariyankuppam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bahour",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nettapakkam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kurumbapet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lawspet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "muthialpet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "reddiarpalayam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mannadipet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sorapet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sedarapet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kottaucherry",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "neravy",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nedungadu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "thirunallar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ludhiana",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "amritsar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jalandhar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "patiala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bathinda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mohali",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hoshiarpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pathankot",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "moga",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "batala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "abohar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khanna",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "phagwara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "firozpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kapurthala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rajpura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "muktsar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "barnala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "faridkot",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sunam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jaipur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jodhpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kota",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bikaner",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ajmer",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "udaipur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bhilwara",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "alwar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bharatpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sri-ganganagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sikar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pali",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chittorgarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tonk",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kishangarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "beawar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "hanumangarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dholpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sawai-madhopur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "churu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gangtok",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "namchi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "geyzing",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mangan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rangpo",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jorethang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "singtam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nayabazar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rabdentse",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "soreng",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pakyong",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chungthang",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lachen",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lachung",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ravangla",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rhenock",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dikchu",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dentam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "yuksom",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "majitar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chennai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "coimbatore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "madurai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "tiruchirappalli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "salem",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "tiruppur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "erode",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "vellore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "tirunelveli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "thoothukudi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "nagercoil",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "thanjavur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "dindigul",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "kanchipuram",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "karur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "cuddalore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "kumbakonam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "hosur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "neyveli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "rajapalayam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14347.0,
+    "carat_22k": 13151.0,
+    "carat_18k": 10966.0,
+    "carat_14k": 8370.0
+  },
+  {
+    "city_slug": "hyderabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "warangal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nizamabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "karimnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khammam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ramagundam",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mahbubnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nalgonda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "adilabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "suryapet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "miryalaguda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "siddipet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jagtial",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mancherial",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nirmal",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kothagudem",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bodhan",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kamareddy",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sangareddy",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "wanaparthy",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "agartala",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dharmanagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "udaipur-tripura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kailasahar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bishalgarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "teliamura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "khowai",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "belonia",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ambassa",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ranirbazar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sonamura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "sabroom",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "santirbazar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kamalpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "amarpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mohanpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jirania",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kumarghat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "panisagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "melaghar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "lucknow",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kanpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ghaziabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "agra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "meerut",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "varanasi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "prayagraj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bareilly",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "aligarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "moradabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "saharanpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "gorakhpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "noida",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "firozabad",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "jhansi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "muzaffarnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mathura",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ayodhya",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rampur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "shahjahanpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "dehradun",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "haridwar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "roorkee",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "haldwani",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rudrapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kashipur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "rishikesh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "nainital",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pithoragarh",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ramnagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "almora",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kotdwar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "mussoorie",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "tehri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "uttarkashi",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "chamoli",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "pauri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "ranikhet",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "bageshwar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "champawat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14485.0,
+    "carat_22k": 13266.0,
+    "carat_18k": 10860.0,
+    "carat_14k": 8450.0
+  },
+  {
+    "city_slug": "kolkata",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "howrah",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "asansol",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "siliguri",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "durgapur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "bardhaman",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "malda",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "baharampur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "habra",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "kharagpur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "shantipur",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "dankuni",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "dhulian",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "ranaghat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "haldia",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "raiganj",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "krishnanagar",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "nabadwip",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "midnapore",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  },
+  {
+    "city_slug": "balurghat",
+    "unit": "per gram",
+    "date": "2026-07-24T00:00:00Z",
+    "carat_24k": 14422.0,
+    "carat_22k": 13220.0,
+    "carat_18k": 10816.0,
+    "carat_14k": 8412.0
+  }
+]

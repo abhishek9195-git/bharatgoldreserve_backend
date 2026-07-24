@@ -1,10 +1,12 @@
 # Alembic commands
-rm migrations/versions/*.py   
+rm -rf migrations/versions/*.py   
 alembic stamp base
 alembic revision --autogenerate -m "Updates"
 alembic upgrade head
 
 uvicorn app.main:app --reload 
+
+python -m scripts.populate_data 
 
 
 // migrations/env.py
