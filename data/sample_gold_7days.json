@@ -1,0 +1,1472 @@
+[
+  {
+    "carat": "24K",
+    "price": 7560,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6924,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5670,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7580,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6943,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5685,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7600,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6961,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5700,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7615,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6975,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5711,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7590,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6952,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5692,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7625,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6984,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5718,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7645,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 7002,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5733,
+    "unit": "per gram",
+    "city_slug": "mumbai",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7550,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6915,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5662,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7570,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6934,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5677,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7590,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6952,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5692,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7605,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6966,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5703,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7580,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6943,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5685,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7615,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6975,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5711,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7635,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6993,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5726,
+    "unit": "per gram",
+    "city_slug": "pune",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7510,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6879,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5632,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7530,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6897,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5647,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7550,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6915,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5662,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7565,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6929,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5673,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7540,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6906,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5655,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7575,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6938,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5681,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7595,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6957,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5696,
+    "unit": "per gram",
+    "city_slug": "bengaluru",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7540,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6906,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5655,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7560,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6924,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5670,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7580,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6943,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5685,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7595,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6957,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5696,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7570,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6934,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5677,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7605,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6966,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5703,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7625,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6984,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5718,
+    "unit": "per gram",
+    "city_slug": "chennai",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7570,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6934,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5677,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7590,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6952,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5692,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7610,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6970,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5707,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7625,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6984,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5718,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7600,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6961,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5700,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7635,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6993,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5726,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7655,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 7011,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5741,
+    "unit": "per gram",
+    "city_slug": "kolkata",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7580,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6943,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5685,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7600,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6961,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5700,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7620,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6979,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5715,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7635,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6993,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5726,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7610,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6970,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5707,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7645,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 7002,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5733,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7665,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 7021,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5748,
+    "unit": "per gram",
+    "city_slug": "delhi",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7500,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6870,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5625,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7520,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6888,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5640,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7540,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6906,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5655,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7555,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6920,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5666,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7530,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6897,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5647,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7565,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6929,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5673,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7585,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6947,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5688,
+    "unit": "per gram",
+    "city_slug": "patna",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7480,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6851,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5610,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7500,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6870,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5625,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7520,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6888,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5640,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7535,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6902,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5651,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7510,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6879,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5632,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7545,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6911,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5658,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7565,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6929,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5673,
+    "unit": "per gram",
+    "city_slug": "darbhanga",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7530,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6897,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5647,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7550,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6915,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5662,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7570,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6934,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5677,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7585,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6947,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5688,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7560,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6924,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5670,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7595,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6957,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5696,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7615,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6975,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5711,
+    "unit": "per gram",
+    "city_slug": "hyderabad",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7555,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6920,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5666,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-17T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7575,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6938,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5681,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-18T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7595,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6957,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5696,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-19T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7610,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6970,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5707,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-20T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7585,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6947,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5688,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-21T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7620,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6979,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5715,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-22T10:00:00Z"
+  },
+  {
+    "carat": "24K",
+    "price": 7640,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "22K",
+    "price": 6998,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-23T10:00:00Z"
+  },
+  {
+    "carat": "18K",
+    "price": 5730,
+    "unit": "per gram",
+    "city_slug": "ahmedabad",
+    "date": "2026-07-23T10:00:00Z"
+  }
+]

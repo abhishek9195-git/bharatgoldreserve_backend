@@ -1,0 +1,2162 @@
+[
+  {
+    "name": "Visakhapatnam",
+    "slug": "visakhapatnam",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Vijayawada",
+    "slug": "vijayawada",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Guntur",
+    "slug": "guntur",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nellore",
+    "slug": "nellore",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kurnool",
+    "slug": "kurnool",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rajahmundry",
+    "slug": "rajahmundry",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tirupati",
+    "slug": "tirupati",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kakinada",
+    "slug": "kakinada",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kadapa",
+    "slug": "kadapa",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Anantapur",
+    "slug": "anantapur",
+    "state_slug": "andhra-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Itanagar",
+    "slug": "itanagar",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Naharlagun",
+    "slug": "naharlagun",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Pasighat",
+    "slug": "pasighat",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tawang",
+    "slug": "tawang",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ziro",
+    "slug": "ziro",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tezu",
+    "slug": "tezu",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bomdila",
+    "slug": "bomdila",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Aalo",
+    "slug": "aalo",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Roing",
+    "slug": "roing",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Changlang",
+    "slug": "changlang",
+    "state_slug": "arunachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Guwahati",
+    "slug": "guwahati",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Silchar",
+    "slug": "silchar",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dibrugarh",
+    "slug": "dibrugarh",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jorhat",
+    "slug": "jorhat",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nagaon",
+    "slug": "nagaon",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tinsukia",
+    "slug": "tinsukia",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tezpur",
+    "slug": "tezpur",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bongaigaon",
+    "slug": "bongaigaon",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dhubri",
+    "slug": "dhubri",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Karimganj",
+    "slug": "karimganj",
+    "state_slug": "assam",
+    "country_slug": "india"
+  },
+  {
+    "name": "Patna",
+    "slug": "patna",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Gaya",
+    "slug": "gaya",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhagalpur",
+    "slug": "bhagalpur",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Muzaffarpur",
+    "slug": "muzaffarpur",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Purnia",
+    "slug": "purnia",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Darbhanga",
+    "slug": "darbhanga",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bihar Sharif",
+    "slug": "bihar-sharif",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Arrah",
+    "slug": "arrah",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Begusarai",
+    "slug": "begusarai",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Katihar",
+    "slug": "katihar",
+    "state_slug": "bihar",
+    "country_slug": "india"
+  },
+  {
+    "name": "Raipur",
+    "slug": "raipur",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhilai",
+    "slug": "bhilai",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bilaspur",
+    "slug": "bilaspur",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Korba",
+    "slug": "korba",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rajnandgaon",
+    "slug": "rajnandgaon",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Raigarh",
+    "slug": "raigarh",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jagdalpur",
+    "slug": "jagdalpur",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ambikapur",
+    "slug": "ambikapur",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dhamtari",
+    "slug": "dhamtari",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mahasamund",
+    "slug": "mahasamund",
+    "state_slug": "chhattisgarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Panaji",
+    "slug": "panaji",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Margao",
+    "slug": "margao",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Vasco da Gama",
+    "slug": "vasco-da-gama",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mapusa",
+    "slug": "mapusa",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ponda",
+    "slug": "ponda",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bicholim",
+    "slug": "bicholim",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Curchorem",
+    "slug": "curchorem",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Cuncolim",
+    "slug": "cuncolim",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Valpoi",
+    "slug": "valpoi",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Pernem",
+    "slug": "pernem",
+    "state_slug": "goa",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ahmedabad",
+    "slug": "ahmedabad",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Surat",
+    "slug": "surat",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Vadodara",
+    "slug": "vadodara",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rajkot",
+    "slug": "rajkot",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhavnagar",
+    "slug": "bhavnagar",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jamnagar",
+    "slug": "jamnagar",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Junagadh",
+    "slug": "junagadh",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Gandhinagar",
+    "slug": "gandhinagar",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Anand",
+    "slug": "anand",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Navsari",
+    "slug": "navsari",
+    "state_slug": "gujarat",
+    "country_slug": "india"
+  },
+  {
+    "name": "Gurugram",
+    "slug": "gurugram",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Faridabad",
+    "slug": "faridabad",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Panipat",
+    "slug": "panipat",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ambala",
+    "slug": "ambala",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Yamunanagar",
+    "slug": "yamunanagar",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rohtak",
+    "slug": "rohtak",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hisar",
+    "slug": "hisar",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Karnal",
+    "slug": "karnal",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Sonipat",
+    "slug": "sonipat",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Panchkula",
+    "slug": "panchkula",
+    "state_slug": "haryana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Shimla",
+    "slug": "shimla",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dharamshala",
+    "slug": "dharamshala",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mandi",
+    "slug": "mandi",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Solan",
+    "slug": "solan",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Baddi",
+    "slug": "baddi",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nahan",
+    "slug": "nahan",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kullu",
+    "slug": "kullu",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hamirpur",
+    "slug": "hamirpur",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bilaspur",
+    "slug": "bilaspur",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Chamba",
+    "slug": "chamba",
+    "state_slug": "himachal-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ranchi",
+    "slug": "ranchi",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jamshedpur",
+    "slug": "jamshedpur",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dhanbad",
+    "slug": "dhanbad",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bokaro Steel City",
+    "slug": "bokaro-steel-city",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hazaribagh",
+    "slug": "hazaribagh",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Deoghar",
+    "slug": "deoghar",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Giridih",
+    "slug": "giridih",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ramgarh",
+    "slug": "ramgarh",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Medininagar",
+    "slug": "medininagar",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Chakra",
+    "slug": "chakra",
+    "state_slug": "jharkhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bengaluru",
+    "slug": "bengaluru",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mysuru",
+    "slug": "mysuru",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mangaluru",
+    "slug": "mangaluru",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hubballi",
+    "slug": "hubballi",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Belagavi",
+    "slug": "belagavi",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Davangere",
+    "slug": "davangere",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ballari",
+    "slug": "ballari",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Vijayapura",
+    "slug": "vijayapura",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Shivamogga",
+    "slug": "shivamogga",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tumakuru",
+    "slug": "tumakuru",
+    "state_slug": "karnataka",
+    "country_slug": "india"
+  },
+  {
+    "name": "Thiruvananthapuram",
+    "slug": "thiruvananthapuram",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kochi",
+    "slug": "kochi",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kozhikode",
+    "slug": "kozhikode",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Thrissur",
+    "slug": "thrissur",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kollam",
+    "slug": "kollam",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kannur",
+    "slug": "kannur",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Alappuzha",
+    "slug": "alappuzha",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kottayam",
+    "slug": "kottayam",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Palakkad",
+    "slug": "palakkad",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Malappuram",
+    "slug": "malappuram",
+    "state_slug": "kerala",
+    "country_slug": "india"
+  },
+  {
+    "name": "Indore",
+    "slug": "indore",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhopal",
+    "slug": "bhopal",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jabalpur",
+    "slug": "jabalpur",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Gwalior",
+    "slug": "gwalior",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ujjain",
+    "slug": "ujjain",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Sagar",
+    "slug": "sagar",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dewas",
+    "slug": "dewas",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Satna",
+    "slug": "satna",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ratlam",
+    "slug": "ratlam",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rewa",
+    "slug": "rewa",
+    "state_slug": "madhya-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mumbai",
+    "slug": "mumbai",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Pune",
+    "slug": "pune",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nagpur",
+    "slug": "nagpur",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Thane",
+    "slug": "thane",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nashik",
+    "slug": "nashik",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kalyan-Dombivli",
+    "slug": "kalyan-dombivli",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Vasai-Virar",
+    "slug": "vasai-virar",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Chhatrapati Sambhajinagar",
+    "slug": "chhatrapati-sambhajinagar",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Solapur",
+    "slug": "solapur",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Amravati",
+    "slug": "amravati",
+    "state_slug": "maharashtra",
+    "country_slug": "india"
+  },
+  {
+    "name": "Imphal",
+    "slug": "imphal",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Churachandpur",
+    "slug": "churachandpur",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Thoubal",
+    "slug": "thoubal",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bishnupur",
+    "slug": "bishnupur",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ukhrul",
+    "slug": "ukhrul",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Senapati",
+    "slug": "senapati",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kakching",
+    "slug": "kakching",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jiribam",
+    "slug": "jiribam",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tamenglong",
+    "slug": "tamenglong",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Moreh",
+    "slug": "moreh",
+    "state_slug": "manipur",
+    "country_slug": "india"
+  },
+  {
+    "name": "Shillong",
+    "slug": "shillong",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tura",
+    "slug": "tura",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jowai",
+    "slug": "jowai",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nongpoh",
+    "slug": "nongpoh",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Williamnagar",
+    "slug": "williamnagar",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Resubelpara",
+    "slug": "resubelpara",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Baghmara",
+    "slug": "baghmara",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nongstoin",
+    "slug": "nongstoin",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mairang",
+    "slug": "mairang",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Cherrapunji",
+    "slug": "cherrapunji",
+    "state_slug": "meghalaya",
+    "country_slug": "india"
+  },
+  {
+    "name": "Aizawl",
+    "slug": "aizawl",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Lunglei",
+    "slug": "lunglei",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Saiha",
+    "slug": "saiha",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Champhai",
+    "slug": "champhai",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kolasib",
+    "slug": "kolasib",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Serchhip",
+    "slug": "serchhip",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Lawngtlai",
+    "slug": "lawngtlai",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mamit",
+    "slug": "mamit",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hnahthial",
+    "slug": "hnahthial",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Khawzawl",
+    "slug": "khawzawl",
+    "state_slug": "mizoram",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kohima",
+    "slug": "kohima",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dimapur",
+    "slug": "dimapur",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mokokchung",
+    "slug": "mokokchung",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tuensang",
+    "slug": "tuensang",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Wokha",
+    "slug": "wokha",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Zunheboto",
+    "slug": "zunheboto",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mon",
+    "slug": "mon",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Phek",
+    "slug": "phek",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kiphire",
+    "slug": "kiphire",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Longleng",
+    "slug": "longleng",
+    "state_slug": "nagaland",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhubaneswar",
+    "slug": "bhubaneswar",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Cuttack",
+    "slug": "cuttack",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rourkela",
+    "slug": "rourkela",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Berhampur",
+    "slug": "berhampur",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Sambalpur",
+    "slug": "sambalpur",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Puri",
+    "slug": "puri",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Balasore",
+    "slug": "balasore",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhadrak",
+    "slug": "bhadrak",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Baripada",
+    "slug": "baripada",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jharsuguda",
+    "slug": "jharsuguda",
+    "state_slug": "odisha",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ludhiana",
+    "slug": "ludhiana",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Amritsar",
+    "slug": "amritsar",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jalandhar",
+    "slug": "jalandhar",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Patiala",
+    "slug": "patiala",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bathinda",
+    "slug": "bathinda",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mohali",
+    "slug": "mohali",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Pathankot",
+    "slug": "pathankot",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hoshiarpur",
+    "slug": "hoshiarpur",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Batala",
+    "slug": "batala",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Moga",
+    "slug": "moga",
+    "state_slug": "punjab",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jodhpur",
+    "slug": "jodhpur",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kota",
+    "slug": "kota",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bikaner",
+    "slug": "bikaner",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ajmer",
+    "slug": "ajmer",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Udaipur",
+    "slug": "udaipur",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhilwara",
+    "slug": "bhilwara",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Alwar",
+    "slug": "alwar",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Sikar",
+    "slug": "sikar",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bharatpur",
+    "slug": "bharatpur",
+    "state_slug": "rajasthan",
+    "country_slug": "india"
+  },
+  {
+    "name": "Gangtok",
+    "slug": "gangtok",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Namchi",
+    "slug": "namchi",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Gyalshing",
+    "slug": "gyalshing",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mangan",
+    "slug": "mangan",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Singtam",
+    "slug": "singtam",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rangpo",
+    "slug": "rangpo",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jorethang",
+    "slug": "jorethang",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ravangla",
+    "slug": "ravangla",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Pelling",
+    "slug": "pelling",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Lachung",
+    "slug": "lachung",
+    "state_slug": "sikkim",
+    "country_slug": "india"
+  },
+  {
+    "name": "Chennai",
+    "slug": "chennai",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Coimbatore",
+    "slug": "coimbatore",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Madurai",
+    "slug": "madurai",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tiruchirappalli",
+    "slug": "tiruchirappalli",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Salem",
+    "slug": "salem",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tiruppur",
+    "slug": "tiruppur",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Erode",
+    "slug": "erode",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Vellore",
+    "slug": "vellore",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Tirunelveli",
+    "slug": "tirunelveli",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Thanjavur",
+    "slug": "thanjavur",
+    "state_slug": "tamil-nadu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hyderabad",
+    "slug": "hyderabad",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Warangal",
+    "slug": "warangal",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nizamabad",
+    "slug": "nizamabad",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Khammam",
+    "slug": "khammam",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Karimnagar",
+    "slug": "karimnagar",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ramagundam",
+    "slug": "ramagundam",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mahbubnagar",
+    "slug": "mahbubnagar",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nalgonda",
+    "slug": "nalgonda",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Adilabad",
+    "slug": "adilabad",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Suryapet",
+    "slug": "suryapet",
+    "state_slug": "telangana",
+    "country_slug": "india"
+  },
+  {
+    "name": "Agartala",
+    "slug": "agartala",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Udaipur",
+    "slug": "udaipur",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dharmanagar",
+    "slug": "dharmanagar",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kailasahar",
+    "slug": "kailasahar",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Belonia",
+    "slug": "belonia",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Khowai",
+    "slug": "khowai",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ambassa",
+    "slug": "ambassa",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bishalgarh",
+    "slug": "bishalgarh",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Teliamura",
+    "slug": "teliamura",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Santirbazar",
+    "slug": "santirbazar",
+    "state_slug": "tripura",
+    "country_slug": "india"
+  },
+  {
+    "name": "Lucknow",
+    "slug": "lucknow",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kanpur",
+    "slug": "kanpur",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Varanasi",
+    "slug": "varanasi",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Agra",
+    "slug": "agra",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Prayagraj",
+    "slug": "prayagraj",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ghaziabad",
+    "slug": "ghaziabad",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Noida",
+    "slug": "noida",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Meerut",
+    "slug": "meerut",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bareilly",
+    "slug": "bareilly",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Gorakhpur",
+    "slug": "gorakhpur",
+    "state_slug": "uttar-pradesh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dehradun",
+    "slug": "dehradun",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Haridwar",
+    "slug": "haridwar",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Roorkee",
+    "slug": "roorkee",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Haldwani",
+    "slug": "haldwani",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rudraprashad",
+    "slug": "rudraprashad",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kashipur",
+    "slug": "kashipur",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rishikesh",
+    "slug": "rishikesh",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Pantnagar",
+    "slug": "pantnagar",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Pithoragarh",
+    "slug": "pithoragarh",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Almora",
+    "slug": "almora",
+    "state_slug": "uttarakhand",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kolkata",
+    "slug": "kolkata",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Howrah",
+    "slug": "howrah",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Asansol",
+    "slug": "asansol",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Siliguri",
+    "slug": "siliguri",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Durgapur",
+    "slug": "durgapur",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bardhaman",
+    "slug": "bardhaman",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Malda",
+    "slug": "malda",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Baharampur",
+    "slug": "baharampur",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Habra",
+    "slug": "habra",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kharagpur",
+    "slug": "kharagpur",
+    "state_slug": "west-bengal",
+    "country_slug": "india"
+  },
+  {
+    "name": "Port Blair",
+    "slug": "port-blair",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Garacharma",
+    "slug": "garacharma",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bambooflat",
+    "slug": "bambooflat",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Prothrapur",
+    "slug": "prothrapur",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mayabunder",
+    "slug": "mayabunder",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Diglipur",
+    "slug": "diglipur",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rangat",
+    "slug": "rangat",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Car Nicobar",
+    "slug": "car-nicobar",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Hut Bay",
+    "slug": "hut-bay",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nancowry",
+    "slug": "nancowry",
+    "state_slug": "andaman-and-nicobar-islands",
+    "country_slug": "india"
+  },
+  {
+    "name": "Chandigarh",
+    "slug": "chandigarh",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Manimajra",
+    "slug": "manimajra",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Burail",
+    "slug": "burail",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Attawa",
+    "slug": "attawa",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Badheri",
+    "slug": "badheri",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dadu Majra",
+    "slug": "dadu-majra",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dhanas",
+    "slug": "dhanas",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kaimbwala",
+    "slug": "kaimbwala",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Maloya",
+    "slug": "maloya",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Raipur Kalan",
+    "slug": "raipur-kalan",
+    "state_slug": "chandigarh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Daman",
+    "slug": "daman",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Diu",
+    "slug": "diu",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Silvassa",
+    "slug": "silvassa",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Amli",
+    "slug": "amli",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Naroli",
+    "slug": "naroli",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dadra",
+    "slug": "dadra",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bhimpore",
+    "slug": "bhimpore",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Dunetha",
+    "slug": "dunetha",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kachigam",
+    "slug": "kachigam",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kadaiya",
+    "slug": "kadaiya",
+    "state_slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "country_slug": "india"
+  },
+  {
+    "name": "New Delhi",
+    "slug": "new-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "North Delhi",
+    "slug": "north-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "South Delhi",
+    "slug": "south-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "East Delhi",
+    "slug": "east-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "West Delhi",
+    "slug": "west-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "Central Delhi",
+    "slug": "central-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "North East Delhi",
+    "slug": "north-east-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "North West Delhi",
+    "slug": "north-west-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "South East Delhi",
+    "slug": "south-east-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "South West Delhi",
+    "slug": "south-west-delhi",
+    "state_slug": "delhi",
+    "country_slug": "india"
+  },
+  {
+    "name": "Srinagar",
+    "slug": "srinagar",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Jammu",
+    "slug": "jammu",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Anantnag",
+    "slug": "anantnag",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Baramulla",
+    "slug": "baramulla",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kathua",
+    "slug": "kathua",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Udhampur",
+    "slug": "udhampur",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Sopore",
+    "slug": "sopore",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Rajouri",
+    "slug": "rajouri",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Poonch",
+    "slug": "poonch",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ganderbal",
+    "slug": "ganderbal",
+    "state_slug": "jammu-and-kashmir",
+    "country_slug": "india"
+  },
+  {
+    "name": "Leh",
+    "slug": "leh",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kargil",
+    "slug": "kargil",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Diskit",
+    "slug": "diskit",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Padum",
+    "slug": "padum",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Drass",
+    "slug": "drass",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nyoma",
+    "slug": "nyoma",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Khaltsi",
+    "slug": "khaltsi",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Sankoo",
+    "slug": "sankoo",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Turtuk",
+    "slug": "turtuk",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Chushul",
+    "slug": "chushul",
+    "state_slug": "ladakh",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kavaratti",
+    "slug": "kavaratti",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Agatti",
+    "slug": "agatti",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Amini",
+    "slug": "amini",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Andrott",
+    "slug": "andrott",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kadmat",
+    "slug": "kadmat",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kalpeni",
+    "slug": "kalpeni",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Kiltan",
+    "slug": "kiltan",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Chetlat",
+    "slug": "chetlat",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bitra",
+    "slug": "bitra",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Minicoy",
+    "slug": "minicoy",
+    "state_slug": "lakshadweep",
+    "country_slug": "india"
+  },
+  {
+    "name": "Puducherry",
+    "slug": "puducherry",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Karaikal",
+    "slug": "karaikal",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mahe",
+    "slug": "mahe",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Yanam",
+    "slug": "yanam",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ozhukarai",
+    "slug": "ozhukarai",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Ariyankuppam",
+    "slug": "ariyankuppam",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Villianur",
+    "slug": "villianur",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Bahour",
+    "slug": "bahour",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Nettapakkam",
+    "slug": "nettapakkam",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  },
+  {
+    "name": "Mannadipet",
+    "slug": "mannadipet",
+    "state_slug": "puducherry",
+    "country_slug": "india"
+  }
+]
