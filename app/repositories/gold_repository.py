@@ -259,6 +259,67 @@ class GoldRepository:
             result = await db.execute(stmt)
             return result.scalars().all()
 
+    async def get_slug_history(
+        self,
+        slug: str,
+        limit,
+        db: AsyncSession
+    ) -> List[GoldPrice]:
+        """
+        Retrieves historical gold prices for any location slug (City, State, or Country).
+        
+        1. Checks if the slug is a City -> fetches by GoldPrice.city_id
+        2. Checks if the slug is a State -> fetches by GoldPrice.state_id
+        3. Checks if the slug is a Country -> fetches by GoldPrice.country_id
+        
+        Ordered descending by date (most recent first).
+        """
+        clean_slug = slug.strip().lower()
+
+        # 1. Check if slug belongs to a City
+        res_city = await db.execute(select(City.id).where(City.slug == clean_slug))
+        city_id = res_city.scalar_one_or_none()
+
+        if city_id:
+            stmt = (
+                select(GoldPrice)
+                .where(GoldPrice.city_id == city_id)
+                .order_by(GoldPrice.date.desc())
+                .limit(limit)
+            )
+            result = await db.execute(stmt)
+            return list(result.scalars().all())
+
+        # 2. Check if slug belongs to a State
+        res_state = await db.execute(select(State.id).where(State.slug == clean_slug))
+        state_id = res_state.scalar_one_or_none()
+
+        if state_id:
+            stmt = (
+                select(GoldPrice)
+                .where(GoldPrice.state_id == state_id)
+                .order_by(GoldPrice.date.desc())
+                .limit(limit)
+            )
+            result = await db.execute(stmt)
+            return list(result.scalars().all())
+
+        # 3. Check if slug belongs to a Country
+        res_country = await db.execute(select(Country.id).where(Country.slug == clean_slug))
+        country_id = res_country.scalar_one_or_none()
+
+        if country_id:
+            stmt = (
+                select(GoldPrice)
+                .where(GoldPrice.country_id == country_id)
+                .order_by(GoldPrice.date.desc())
+                .limit(limit)
+            )
+            result = await db.execute(stmt)
+            return list(result.scalars().all())
+
+        return []
+    
     async def get_gold_price_history(self, slug: str, db: AsyncSession):
         """
         Fetch gold price records for a given slug (city/state/country),
@@ -299,30 +360,3 @@ class GoldRepository:
             "unit": latest.unit,
         }
 
-    async def get_gold_price_history_by_slug_carat_and_number_of_days(
-        self, slug: str, carat: str, number_of_days: int, db: AsyncSession
-    ):
-        """
-        Fetch historical price trends for a specific carat (e.g. '24k', '22k') 
-        filtered by trailing days count.
-        """
-        cutoff_date = datetime.now(timezone.utc) - timedelta(days=number_of_days)
-        prices = await self.get_gold_by_slug(slug, db)
-
-        if not prices:
-            return []
-
-        carat_attr = f"carat_{carat.lower()}"
-        filtered = []
-
-        for p in prices:
-            p_date = p.date if isinstance(p.date, datetime) else datetime.fromisoformat(str(p.date))
-            if p_date >= cutoff_date:
-                price_val = getattr(p, carat_attr, None)
-                if price_val is not None:
-                    filtered.append({
-                        "date": p.date.date().isoformat() if hasattr(p.date, "date") else str(p.date),
-                        "price": price_val,
-                    })
-
-        return filtered

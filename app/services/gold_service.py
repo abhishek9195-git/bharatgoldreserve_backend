@@ -174,20 +174,13 @@ class GoldService:
         return data
 
 
-    async def get_city_history(self, slug: str, days: int = 7):
+    async def get_slug_history(self, slug: str, days: int = 7):
         print("==> get_city_history")
         slug = slug.strip().lower()
-        data = await self.repo.get_city_history(slug, days, self.db)
+        data = await self.repo.get_slug_history(slug, days, self.db)
         if not data:
             return {"error": f"No gold history found for slug '{slug}'"}
         return data
-    
-    async def get_gold_price_history_by_slug_carat_and_number_of_days(
-        self, slug: str, carat: str, days: int
-    ):
-        return await self.repo.get_gold_price_history_by_slug_carat_and_number_of_days(
-            slug, carat, days, self.db
-        )
 
     async def get_price_latest(self, slug: str):
         data = await self.repo.get_gold_price_latest(slug, self.db)

@@ -131,7 +131,7 @@ async def get_gold_history(
     """
     Fetches historical gold price trends for a given city slug.
     """
-    history = await service.get_city_history(
+    history = await service.get_slug_history(
         slug,
         days=days
     )
