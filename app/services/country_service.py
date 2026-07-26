@@ -1,25 +1,17 @@
-from sqlalchemy.ext.asyncio import AsyncSession
+from typing import Optional
+from app.db.models.country import Country
 from app.repositories.country_repository import CountryRepository
 
+
 class CountryService:
-    def __init__(self, repo: CountryRepository, db: AsyncSession):
-        self.repo = repo
-        self.db = db
+    def __init__(self, country_repo: CountryRepository):
+        self.country_repo = country_repo
 
-    async def get_all(self):
-        return await self.repo.get_all(self.db)
-    
-    async def create(self, name: str):
-        return await self.repo.create(name, self.db)
+    async def fetch_slug_list(self) -> list[str]:
+        return await self.country_repo.get_all_slugs()
 
-    async def get_by_id(self, country_id: int):
-        return await self.repo.get_by_id(country_id, self.db)
+    async def fetch_all_countries(self) -> list[Country]:
+        return await self.country_repo.get_all_countries()
 
-    async def update(self, country_id: int, name: str):
-        return await self.repo.update(country_id, name, self.db)
-
-    async def remove(self, country_id: int):
-        return await self.repo.remove(country_id, self.db)
-
-    async def fetch_country_by_slug(self, slug: str):
-        return await self.repo.fetch_country_by_slug(slug, self.db)
+    async def fetch_country_by_slug(self, slug: str) -> Optional[Country]:
+        return await self.country_repo.get_by_slug(slug)

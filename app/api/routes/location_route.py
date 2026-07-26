@@ -1,29 +1,15 @@
-# app/api/routes/location_route.py
+# app/routes/location_routes.py
 from fastapi import APIRouter, Depends
-from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy.future import select
-from app.db.session import get_db
-from app.db.models.location import Country, State, City
-from sqlalchemy.orm import selectinload
+from app.services.location_service import LocationService
+from app.schemas.location_schema import StaticPathsResponse
+from app.dependencies import get_location_service  # Dependency provider
 
-router = APIRouter()
+router = APIRouter(prefix="", tags=["Locations"])
 
-@router.get("/countries")
-async def get_countries(db: AsyncSession = Depends(get_db)):
-    result = await db.execute(select(Country))
-    return result.scalars().all()
 
-@router.get("/states/{country_id}")
-async def get_states(country_id: int, db: AsyncSession = Depends(get_db)):
-    result = await db.execute(select(State).where(State.country_id == country_id))
-    return result.scalars().all()
-
-@router.get("/cities/{state_id}")
-async def get_cities(state_id: int, db: AsyncSession = Depends(get_db)):
-    result = await db.execute(
-        select(City)
-        .options(selectinload(City.gold_prices))   # ✅ eager load gold prices
-        .where(City.state_id == state_id)
-    )
-    cities = result.scalars().all()
-    return cities
+@router.get("/", response_model=StaticPathsResponse, response_model_exclude_none=True)
+async def get_static_paths(
+    service: LocationService = Depends(get_location_service),
+):
+    """Returns all geographic slugs pre-formatted for Astro's getStaticPaths."""
+    return await service.get_static_paths_data()
