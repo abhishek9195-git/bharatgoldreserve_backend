@@ -1,56 +1,49 @@
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
+
 from app.db.session import get_db
-from app.dependencies import get_country_service
+from app.repositories.country_repository import CountryRepository
 from app.services.country_service import CountryService
+from app.schemas.country_schema import CountryResponse
+from app.dependencies import get_country_service
 
-router = APIRouter()
+router = APIRouter(prefix="/countries", tags=["Countries"])
 
-# --- CRUD Endpoints ---
-@router.get("/countries")
-async def get_all(
-    service: CountryService = Depends(get_country_service)
+
+# def get_country_service(db: AsyncSession = Depends(get_db)) -> CountryService:
+#     repository = CountryRepository(db)
+#     return CountryService(repository)
+
+
+@router.get("/sluglist", response_model=list[str])
+async def get_slug_list(
+    service: CountryService = Depends(get_country_service),
 ):
-    return await service.get_all()
+    """
+    Returns a flat array of slug strings.
+    Fast, lightweight endpoint for dropdowns, sitemaps, and static path generation.
+    """
+    return await service.fetch_slug_list()
 
 
-@router.post("/countries")
-async def create(
-    name: str,
-    service: CountryService = Depends(get_country_service)
+@router.get("", response_model=list[CountryResponse])
+async def get_countries(
+    service: CountryService = Depends(get_country_service),
 ):
-    return await service.create(name)
+    """Fetches a list of all countries with basic info only."""
+    return await service.fetch_all_countries()
 
 
-@router.get("/countries/{country_id}")
-async def get_by_id(
-    country_id: int,
-    service: CountryService = Depends(get_country_service)
-):
-    return await service.get_by_id(country_id)
-
-
-@router.put("/countries/{country_id}")
-async def update(
-    country_id: int,
-    name: str,
-    service: CountryService = Depends(get_country_service)
-):
-    return await service.update(country_id, name)
-
-
-@router.delete("/countries/{country_id}")
-async def remove(
-    country_id: int,
-    service: CountryService = Depends(get_country_service)
-):
-    return await service.remove(country_id)
-
-
-# --- Website Scenario ---
-@router.get("/countries/slug/{slug}")
+@router.get("/slug/{slug}", response_model=CountryResponse)
 async def get_country_by_slug(
     slug: str,
-    service: CountryService = Depends(get_country_service)
+    service: CountryService = Depends(get_country_service),
 ):
-    return await service.fetch_country_by_slug(slug)
+    """Fetches basic details for a single country by slug."""
+    country = await service.fetch_country_by_slug(slug)
+    if not country:
+        raise HTTPException(
+            status_code=status.HTTP_404_NOT_FOUND,
+            detail=f"Country with slug '{slug}' not found",
+        )
+    return country

@@ -1,13 +1,13 @@
 from datetime import datetime, timezone
 from typing import TYPE_CHECKING, Optional
-from sqlalchemy import Integer, String, Float, ForeignKey, DateTime, Index, UniqueConstraint
+from sqlalchemy import DateTime, Float, ForeignKey, Index, Integer, String, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 from app.db.base import Base
 
 if TYPE_CHECKING:
+    from app.db.models.city import City
     from app.db.models.country import Country
     from app.db.models.state import State
-    from app.db.models.city import City
 
 
 class GoldPrice(Base):
@@ -20,7 +20,7 @@ class GoldPrice(Base):
     carat_24k: Mapped[float] = mapped_column(Float, nullable=False)
     carat_22k: Mapped[float] = mapped_column(Float, nullable=False)
     carat_18k: Mapped[float] = mapped_column(Float, nullable=False)
-    carat_14k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)  # Optional for markets without 14k data
+    carat_14k: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
 
     # Default Unit Context
     unit: Mapped[str] = mapped_column(String(20), nullable=False, default="per gram")
@@ -30,7 +30,7 @@ class GoldPrice(Base):
         DateTime(timezone=True),
         default=lambda: datetime.now(timezone.utc),
         nullable=False,
-        index=True
+        index=True,
     )
 
     # Geographic Foreign Keys
@@ -44,16 +44,15 @@ class GoldPrice(Base):
         Integer, ForeignKey("cities.id", ondelete="CASCADE"), nullable=True, index=True
     )
 
-    # Relationships
+    # Relationships (kept for ORM cascades, but defaults to lazy="select")
     country: Mapped[Optional["Country"]] = relationship("Country", back_populates="gold_prices")
     state: Mapped[Optional["State"]] = relationship("State", back_populates="gold_prices")
     city: Mapped[Optional["City"]] = relationship("City", back_populates="gold_prices")
 
     # Table Constraints & Performance Indexes
     __table_args__ = (
-        # Guarantees exactly 1 price entry per city per timestamp
         UniqueConstraint("city_id", "date", name="uq_city_date"),
-        
-        # High-speed historical lookup index
-        Index("idx_city_date_desc", "city_id", date.desc()),
+        Index("idx_gold_city_date_desc", "city_id", date.desc()),
+        Index("idx_gold_state_date_desc", "state_id", date.desc()),
+        Index("idx_gold_country_date_desc", "country_id", date.desc()),
     )
